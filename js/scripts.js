@@ -162,7 +162,7 @@ function onDisplayContacts(arr, highlightedSearchTerm) {
                                                 class="fa-solid fa-phone text-green-500"></i></div>
                                     </a>
                                     <!-- E-mail Icon -->
-                                    <a href="emailto:${arr[i].emailAddr}">
+                                    <a href="mailto:${arr[i].emailAddr}">
                                         <div class="bg-indigo-100 rounded-2 p-2"><i
                                                 class="fa-solid fa-envelope text-indigo-500"></i></div>
                                     </a>
